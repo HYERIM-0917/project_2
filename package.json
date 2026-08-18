@@ -1,0 +1,14 @@
+{
+  "name": "issue-response-report-drafter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node --check server.mjs && node --check src/app.js && node --check src/components.js && node --check app/api/search/route.js && node --check app/api/template/route.js",
+    "dev": "node server.mjs",
+    "start": "node server.mjs"
+  },
+  "devDependencies": {
+    "kordoc": "^4.8.1"
+  }
+}
